@@ -17,7 +17,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: ">=0.17.0 <1.0.0"
-  slang: ^4.19.2
+  slang: ^4.19.3
   slang_flutter: ^4.4.0
 
   ap_common: ^1.0.1-dev.14
@@ -31,20 +31,20 @@ dependencies:
   http: ^1.6.0
   html: ^0.15.7
   http_parser: ^4.0.0
-  image_picker: ^1.2.3
+  image_picker: ^1.2.4
   #third party plugin
   dio: ">=5.8.0+1 <5.10.0"
   dio_cookie_manager: ^3.1.1
   native_dio_adapter: ^1.8.0
   cookie_jar: ^4.0.9
-  crypto: ^3.0.2
+  crypto: ^3.0.8
   encrypt: ^5.0.1
   path: ^1.8.0
   tuple: ^2.0.0
   sprintf: ^7.0.0
-  image: ^4.10.1
+  image: ^4.11.0
   flutter_inappwebview: ^6.1.5
-  google_sign_in_dartio: ^0.3.0
+  google_sign_in_dartio: ^0.3.2
   # tflite_flutter: ^0.11.0
   json_annotation: ^4.12.0
   path_provider: ^2.1.6
